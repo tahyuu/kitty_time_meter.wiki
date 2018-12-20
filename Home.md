@@ -17,12 +17,11 @@ sqlite>
 ```
 
 How To create exe with pyinstaller
-
-* add python the enviroment
-* abcdef
-```   C:\Python27;C:\Python27\Scripts;```
-. Install pip
-   ```cd C:\Python27\Scripts>```
+```
+0, add python the enviroment
+   C:\Python27;C:\Python27\Scripts;
+1, Install pip
+   cd C:\Python27\Scripts>
    easy_install.exe pip
 2, Install pyserial
    pip install pyserial
